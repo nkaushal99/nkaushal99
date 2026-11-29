@@ -52,6 +52,7 @@ I bring practical experience in **distributed backend and AI systems**, includin
 | [Parallel Matrix Engine](https://github.com/nkaushal99/parallel-matrix-engine) | **Primary current project:** C++, OpenMP, MPI, cache locality, performance optimization and benchmarking |
 | [Perf Ninja: Loop Interchange 1](https://github.com/dendibakh/perf-ninja/blob/633bd7b0caa0165652396cd9273f4c885a2d3d28/labs/memory_bound/loop_interchange_1/approach.md) | C++ cache locality, Intel VTune, and annotated assembly. Runtime: 584 ms → 57 ms on the course’s Linux CI benchmark. |
 | [Perf Ninja: Loop Interchange 2](https://github.com/dendibakh/perf-ninja/blob/8923e1b58300d2c8cb2539a25e0645e9cd04a862/labs/memory_bound/loop_interchange_2/approach.md) | Profiled C++ Gaussian blur with Intel VTune, made pixel reads contiguous, and reused one row of sums. Local runtime: 273 ms → 18 ms; course CI passed on Linux and Mac. |
+| [Perf Ninja: Loop Tiling 1](https://github.com/dendibakh/perf-ninja/blob/e5afed8d162470ff420e887c5f15e9868ac3e98f/labs/memory_bound/loop_tiling_1/approach.md) | Profiled a 2,000 × 2,000 C++ matrix transpose with Intel VTune and benchmarked five tile sizes. A 64 × 64 tile cut local median CPU time from 10.3 ms to 4.25 ms (2.42× speedup). |
 | [VibeSense Agent](https://github.com/nkaushal99/vibesense-agent) | Applied AI agent integrating live signals with downstream services |
 | [One RAG](https://github.com/nkaushal99/one-rag) | RAG experimentation, document retrieval and AI data pipelines |
 
