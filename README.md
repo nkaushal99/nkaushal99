@@ -50,6 +50,7 @@ I bring practical experience in **distributed backend and AI systems**, includin
 | Project | What it demonstrates |
 | --- | --- |
 | [Parallel Matrix Engine](https://github.com/nkaushal99/parallel-matrix-engine) | **Primary current project:** C++, OpenMP, MPI, cache locality, performance optimization and benchmarking |
+| [Perf Ninja: Loop Interchange](https://github.com/dendibakh/perf-ninja/blob/633bd7b0caa0165652396cd9273f4c885a2d3d28/labs/memory_bound/loop_interchange_1/approach.md) | C++ cache locality, Intel VTune, and annotated assembly. Runtime: 584 ms → 57 ms on the course’s Linux CI benchmark. |
 | [VibeSense Agent](https://github.com/nkaushal99/vibesense-agent) | Applied AI agent integrating live signals with downstream services |
 | [One RAG](https://github.com/nkaushal99/one-rag) | RAG experimentation, document retrieval and AI data pipelines |
 
