@@ -55,6 +55,9 @@ I bring practical experience in **distributed backend and AI systems**, includin
 | [Perf Ninja: Loop Tiling 1](https://github.com/dendibakh/perf-ninja/blob/e5afed8d162470ff420e887c5f15e9868ac3e98f/labs/memory_bound/loop_tiling_1/approach.md) | Profiled a 2,000 × 2,000 C++ matrix transpose with Intel VTune and benchmarked five tile sizes. A 64 × 64 tile cut local median CPU time from 10.3 ms to 4.25 ms (2.42× speedup). |
 | [Perf Ninja: False Sharing](https://github.com/dendibakh/perf-ninja/blob/58617b72d254546669e81d4eda967cbdbdf4771b/labs/memory_bound/false_sharing_1/approach.md) | Separated per-thread OpenMP atomic counters onto distinct cache lines. Local runtime: 205.58 ms → 29.61 ms (6.94× speedup). Course validation and benchmarks passed on Linux and macOS. |
 | [Perf Ninja: Data Packing](https://github.com/dendibakh/perf-ninja/blob/8a6b4933b50c6677df66e05cbd2253313a0eb917/labs/memory_bound/data_packing/approach.md) | Packed a C++ struct from 40 to 12 bytes on GCC using bit-fields and narrower types, so shuffling and sorting moved fewer bytes and more elements fit in cache. Local validation passed; the 10.5 ms median CPU time was ~3.47× faster than the 36.46 ms saved baseline (indicative comparison). |
+| [Perf Ninja: Function Inlining](https://github.com/dendibakh/perf-ninja/blob/f5b678e264705edc41873441e9509ee7f555ffe2/labs/core_bound/function_inlining_1/solution.cpp) | Replaced C library `qsort` with `std::sort` and an inlineable C++ comparator, removing an opaque callback boundary and enabling compiler optimization. |
+| [Perf Ninja: Vectorization 1](https://github.com/dendibakh/perf-ninja/blob/3c4d238847335213965c453fab45c279022034b1/labs/core_bound/vectorization_1/approach.md) | Reorganized 16 independent sequence alignments into SIMD-friendly lanes; inspected AVX2 packed integer arithmetic. Local median CPU time: 1,082.98 µs → 656.00 µs (1.65× faster). |
+| [Perf Ninja: Vectorization 2](https://github.com/dendibakh/perf-ninja/blob/114b3f8e3a2e531068a7fe0e1cbf3d160c872f59/labs/core_bound/vectorization_2/approach.md) | Restructured a checksum to defer carry folding, allowing auto-vectorization. Local median CPU time: 31.74 µs → 2.83 µs (11.2× faster). |
 | [VibeSense Agent](https://github.com/nkaushal99/vibesense-agent) | Applied AI agent integrating live signals with downstream services |
 | [One RAG](https://github.com/nkaushal99/one-rag) | RAG experimentation, document retrieval and AI data pipelines |
 
@@ -70,7 +73,7 @@ I bring practical experience in **distributed backend and AI systems**, includin
 - B.E. Computer Engineering — Thapar Institute of Engineering & Technology, CGPA 9.3
 - AWS Certified Developer – Associate (2026–2029)
 - AWS Certified Solutions Architect – Associate
-- **Red Hat Certified System Administrator (RHCSA):** preparing for examination; certification not yet earned
+- **Red Hat Certified System Administrator (RHCSA)**
 
 ---
 
